@@ -1,10 +1,9 @@
 ---
-status: publicando
+status: postado
 tipo: reels
 agendar_para: 2026-11-29 09:00
-postado_em:
-link:
-tentativa_em: 2026-11-29 09:08
+postado_em: 2026-11-29 09:09
+link: # media_id 17922143337465076
 ---
 
 ## Legenda
