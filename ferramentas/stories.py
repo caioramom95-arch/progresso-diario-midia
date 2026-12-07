@@ -26,6 +26,9 @@ def linhas() -> list[list[str]]:
 def main() -> int:
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "proximo":
+        if (PASTA / "PAUSADO").exists():  # dono posta o story a mao (com adesivo de link)
+            print("JA_POSTADO_HOJE (pausado: story manual)")
+            return 0
         regs = linhas()
         if any(r[0] == hoje() for r in regs):
             print("JA_POSTADO_HOJE")
