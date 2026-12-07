@@ -1,2 +1,3 @@
 # Stories do Forjado (09:00, 1 por dia, em rodízio s01→s05)
 # Uma linha por story publicado: AAAA-MM-DD | arquivo | media_id
+2026-12-07 | s01.jpg | 18111212534573297
