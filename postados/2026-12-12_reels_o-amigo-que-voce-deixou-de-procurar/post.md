@@ -1,10 +1,9 @@
 ---
-status: publicando
+status: postado
 tipo: reels
 agendar_para: 2026-12-12 09:00
-postado_em:
-link:
-tentativa_em: 2026-12-12 09:08
+postado_em: 2026-12-12 09:10
+link: # media_id desconhecido (timeout do Windsor)
 ---
 
 ## Legenda
