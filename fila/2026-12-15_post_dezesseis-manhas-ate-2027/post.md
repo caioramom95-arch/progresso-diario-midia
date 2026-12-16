@@ -1,9 +1,10 @@
 ---
-status: pronto
+status: publicando
 tipo: post
 agendar_para: 2026-12-15 12:00
 postado_em:
 link:
+tentativa_em: 2026-12-16 12:08
 ---
 
 ## Legenda
