@@ -1,10 +1,9 @@
 ---
-status: publicando
+status: postado
 tipo: reels
 agendar_para: 2026-12-16 12:00
-postado_em:
-link:
-tentativa_em: 2026-12-17 12:09
+postado_em: 2026-12-17 12:10
+link: # media_id 18086273939377703
 formato: versiculo
 ---
 
