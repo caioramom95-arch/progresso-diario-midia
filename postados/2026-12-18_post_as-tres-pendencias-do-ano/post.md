@@ -1,10 +1,9 @@
 ---
-status: publicando
+status: postado
 tipo: post
 agendar_para: 2026-12-18 12:00
-postado_em:
-link:
-tentativa_em: 2026-12-19 12:09
+postado_em: 2026-12-19 12:09
+link: # media_id 17925048945244503
 ---
 
 ## Legenda
