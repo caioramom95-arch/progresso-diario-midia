@@ -1,9 +1,10 @@
 ---
-status: pronto
+status: publicando
 tipo: reels
 agendar_para: 2026-12-31 09:00
 postado_em:
 link:
+tentativa_em: 2027-01-01 09:08
 ---
 
 ## Legenda
